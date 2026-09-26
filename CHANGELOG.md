@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-09-16)
+## Unreleased (2026-09-26)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`a8b875b`](https://github.com/stdlib-js/stdlib/commit/a8b875bfb05205c2845a4814a175a2cbfe59d15a) - **chore:** clean-up [(#15566)](https://github.com/stdlib-js/stdlib/pull/15566) _(by Philipp Burckhardt)_
 -   [`bb1eae9`](https://github.com/stdlib-js/stdlib/commit/bb1eae9b25d30411bbe6dd1c5a4d9e4a7cf9a578) - **chore:** fix JavaScript lint errors [(#11813)](https://github.com/stdlib-js/stdlib/pull/11813) _(by Matt Van Horn)_
 -   [`cc0ab62`](https://github.com/stdlib-js/stdlib/commit/cc0ab62448395c0044c20fa8de044752a4edace2) - **docs:** add missing trailing periods in README descriptions [(#11751)](https://github.com/stdlib-js/stdlib/pull/11751) _(by Philipp Burckhardt)_
 
